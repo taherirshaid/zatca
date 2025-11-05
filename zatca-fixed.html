@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحليل فني ومنهجي للمشهد الإعلامي المحلي والدولي - هيئة الزكاة والضريبة والجمارك</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1, #81c784);
+            color: white;
+            padding: 30px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+        }
+
+        .logo svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .logo-text h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-text h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        /* Content Styles */
+        .content {
+            padding: 40px 0;
+        }
+
+        .hero-banner {
+            text-align: center;
+            padding: 60px 0;
+            background: white;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #00695c;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #00695c;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1);
+            border-radius: 2px;
+        }
+
+        .introduction-content {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Unified Framework Container */
+        .unified-framework-container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+        }
+
+        .introduction-header {
+            background: linear-gradient(135deg, #f8f9fa, #e8f5e8);
+            padding: 30px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .introduction-header .section-title {
+            color: #00695c;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        .introduction-header .introduction-content {
+            background: transparent;
+            padding: 0;
+            box-shadow: none;
+            border-radius: 0;
+            margin: 0;
+        }
+
+        .framework-buttons {
+            padding: 0;
+        }
+
+        .framework-buttons .dropdown-header {
+            border-radius: 0;
+            margin-bottom: 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .framework-buttons .dropdown-header:last-of-type {
+            border-bottom: none;
+            border-radius: 0 0 20px 20px;
+        }
+
+        /* Dropdown/Accordion Styles */
+        .dropdown-header {
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.3s ease;
+            margin-bottom: 20px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 15px rgba(0, 180, 166, 0.2);
+        }
+
+        .dropdown-header:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 180, 166, 0.3);
+        }
+
+        .dropdown-header h3 {
+            margin: 0;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .dropdown-arrow {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .dropdown-content {
+            display: none;
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 0;
+            margin-bottom: 20px;
+            border: 1px solid #e0e0e0;
+            overflow: hidden;
+        }
+
+        .dropdown-content.active {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                max-height: 0;
+            }
+            to {
+                opacity: 1;
+                max-height: 2000px;
+            }
+        }
+
+        .dropdown-list {
+            list-style: none;
+            padding: 20px;
+        }
+
+        .dropdown-list li {
+            padding: 12px 0;
+            color: #555;
+            line-height: 1.7;
+            position: relative;
+            padding-right: 35px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .dropdown-list li:hover {
+            background: linear-gradient(135deg, rgba(0, 180, 166, 0.05), rgba(77, 208, 225, 0.05));
+            transform: translateX(5px);
+        }
+
+        .dropdown-list li:before {
+            content: "";
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 12px;
+            height: 12px;
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1);
+            border-radius: 50%;
+            box-shadow: 0 2px 6px rgba(0, 180, 166, 0.3);
+        }
+
+        /* Achievement Sections Styling */
+        .achievement-section {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .achievement-category {
+            color: #00695c;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #00b4a6;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .achievement-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .achievement-card {
+            background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .achievement-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1);
+        }
+
+        .achievement-card.highlight {
+            border-color: #00b4a6;
+            box-shadow: 0 8px 25px rgba(0, 180, 166, 0.15);
+            background: linear-gradient(135deg, #f0f8ff, #e6fffa);
+        }
+
+        .achievement-card.highlight::before {
+            height: 6px;
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1, #81c784);
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border-color: #4dd0e1;
+        }
+
+        .achievement-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #00695c;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #00b4a6, #4dd0e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .achievement-label {
+            color: #555;
+            font-size: 0.95rem;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .logo-text h1 {
+                font-size: 1.8rem;
+            }
+
+            .achievement-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 15px;
+            }
+
+            .achievement-card {
+                padding: 15px;
+            }
+
+            .achievement-number {
+                font-size: 1.5rem;
+            }
+        }
+
+        /* Methodology Diagram Styles */
+        .methodology-diagram {
+            margin-top: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #f8f9fa, #e8f5e8);
+            border-radius: 15px;
+            border: 2px solid #e0f2f1;
+        }
+
+        .diagram-container {
+            width: 100%;
+            max-width: 650px;
+            height: 550px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .diagram-container svg {
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        /* التصميم المتجاوب */
+        @media (max-width: 768px) {
+            .methodology-diagram {
+                padding: 20px;
+            }
+            
+            .diagram-container {
+                height: 450px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-section">
+                <div class="logo">
+                    <!-- SVG Logo based on ZATCA branding -->
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Shield shape with diagonal lines -->
+                        <defs>
+                            <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00b4a6;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#4dd0e1;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#81c784;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        
+                        <!-- Shield background -->
+                        <path d="M50 10 L20 25 L20 60 Q20 80 50 90 Q80 80 80 60 L80 25 Z" fill="url(#shieldGradient)"/>
+                        
+                        <!-- Diagonal lines pattern -->
+                        <g stroke="white" stroke-width="1.5" opacity="0.8">
+                            <line x1="25" y1="30" x2="35" y2="20"/>
+                            <line x1="30" y1="35" x2="40" y2="25"/>
+                            <line x1="35" y1="40" x2="45" y2="30"/>
+                            <line x1="40" y1="45" x2="50" y2="35"/>
+                            <line x1="45" y1="50" x2="55" y2="40"/>
+                            <line x1="50" y1="55" x2="60" y2="45"/>
+                            <line x1="55" y1="60" x2="65" y2="50"/>
+                            <line x1="60" y1="65" x2="70" y2="55"/>
+                            <line x1="65" y1="70" x2="75" y2="60"/>
+                        </g>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1>هيئة الزكاة والضريبة والجمارك</h1>
+                    <h2>Zakat, Tax and Customs Authority</h2>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+        <div class="container">
+            
+            <!-- Hero Banner -->
+            <section class="hero-banner">
+                <h1 class="hero-title">تحليل فني ومنهجي للمشهد الإعلامي المحلي والدولي</h1>
+                <p class="hero-subtitle">نوفمبر 2025</p>
+            </section>
+
+            <!-- Introduction Section with Framework -->
+            <section class="section">
+                <div class="unified-framework-container">
+                    <!-- مقدمة -->
+                    <div class="introduction-header">
+                        <h2 class="section-title">مقدمة</h2>
+                        <div class="introduction-content">
+                            <p>يتطلب تحديد الموضوعات التي يجب أن تشملها خطة التغطية الإعلامية محليا ودوليا وما يتفرع منها من رسائل تفصيلية جهدا تحليليا كبيرا للحصول على نتائج دقيقة، كما يستخدم في هذه العملية -حسب أفضل الممارسات العالمية - مجموعة من المدخلات المهمة ومنها ما يلي:</p>
+                        </div>
+                    </div>
+
+                    <!-- الأزرار الثلاثة -->
+                    <div class="framework-buttons">
+                        <!-- Dropdown 1: التحليل المنهجي -->
+                        <div class="dropdown-header" onclick="toggleDropdown('analysis-dropdown')">
+                            <h3>📊 التحليل المنهجي</h3>
+                            <span class="dropdown-arrow">▼</span>
+                        </div>
+                        <div id="analysis-dropdown" class="dropdown-content">
+                    <!-- التحليل الاستراتيجي -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🎯 التحليل الاستراتيجي</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-label">التحليل الاتصالي للأهداف والركائز والأولويات والمبادرات الواردة في استراتيجية الهيئة</div>
+                            </div>
+                            <div class="achievement-card highlight">
+                                <div class="achievement-label">تحليل رؤية المملكة واستخراج القواسم المشتركة والتقاطعات مع عمل الهيئة</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- المؤشرات والتحليل المتقدم -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">📊 المؤشرات والتحليل المتقدم</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">الإشارة إلى أهم المؤشرات الدولية المرتبطة بعمل الهيئة وذكر ترتيب السعودية فيها مثل مؤشر LPI</div>
+                            </div>
+                            <div class="achievement-card highlight">
+                                <div class="achievement-label">التوسع في تحليل SWOT بحيث يغطي جميع جوانب نموذج PESTLE في التحليل (البعد السياسي، الاقتصادي، المجتمعي، التقني، التشريعي، البيئي)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- المقارنات والممارسات -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🔍 المقارنات والممارسات</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">عمل مقارنات معيارية مع جهات نظيرة للهيئة خاصة في الجانب الاتصالي والإعلامي</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">تقييم جهود وممارسات الهيئة الإعلامية مع مختلف أصحاب العلاقة خلال السنوات الماضية</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- تحليل المحتوى الإعلامي -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">📱 تحليل المحتوى الإعلامي</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight" style="grid-column: 1 / -1;">
+                                <div class="achievement-label">تحليل مضمون إعلامي حول أهم ما تم نشره عن الهيئة محلياً ودولياً آخر سنتين لا سيما تحليل السوشيال ميديا وأهم ما نُشر على الهاشتاغات المرتبطة بالهيئة</div>
+                            </div>
+                        </div>
+                        
+                        <!-- قسم الهاشتاغات -->
+                        <div style="background: linear-gradient(135deg, #e3f2fd, #f3e5f5); padding: 15px; border-radius: 10px; margin-top: 15px; border-right: 3px solid #4dd0e1;">
+                            <div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;">
+                                <span style="background: #00b4a6; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">#زاتكا</span>
+                                <span style="background: #4dd0e1; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">#الزكاة_والضريبة_والجمارك</span>
+                                <span style="background: #81c784; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">#ZATCA</span>
+                                <span style="background: #00b4a6; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">#الفوترة_الإلكترونية</span>
+                                <span style="background: #4dd0e1; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">#E_Invoicing</span>
+                                <span style="background: #81c784; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">#زكاة_المنشآت</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الاستطلاعات والدراسات -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">📋 الاستطلاعات والدراسات</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">الإشارة إلى أهم استطلاعات الرأي والدراسات التي تم تنفيذها في مجال عمل الهيئة محلياً ودولياً</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- تحليل أصحاب المصلحة -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">👥 تحليل أصحاب المصلحة</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">تحليل أصحاب الاهتمام وعمل قوائم تفصيلية تشملهم جميعاً</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">تحليل المناطق الجغرافية المستهدفة لتحديد اللغات المطلوبة</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dropdown 2: المواضيع المحورية -->
+                <div class="dropdown-header" onclick="toggleDropdown('topics-dropdown')">
+                    <h3>🔍 المواضيع المحورية</h3>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <div id="topics-dropdown" class="dropdown-content">
+                    <!-- مقدمة توضيحية -->
+                    <div style="background: linear-gradient(135deg, #e1f5fe, #e8f5e8); padding: 20px; border-radius: 12px; margin-bottom: 20px; border-right: 4px solid #00b4a6;">
+                        <p style="color: #00695c; font-size: 1rem; line-height: 1.7; margin: 0; text-align: justify;">
+                            بعض الموضوعات التي يجب تحليلها من حيث أهمية النشر محلياً ودولياً ومقدار الزخم الإعلامي الخاص بها، لإنضاج وتطوير خطة النشر والتغطية الإعلامية.
+                        </p>
+                    </div>
+
+                    <!-- الموضوعات الأساسية -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">💼 الخدمات الأساسية</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">جباية الزكاة وتحصيل الضرائب والرسوم الجمركية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">تحقيق أعلى درجات الالتزام من المكلفين</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">الخدمات الزكوية والجمركية والضريبية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">تقديم الإقرارات الضريبية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">اللوائح الزكوية والضريبية</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الأهداف الاستراتيجية -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🎯 الأهداف الاستراتيجية</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-label">أن تكون المملكة مركزاً لوجستياً عالمياً</div>
+                            </div>
+                            <div class="achievement-card highlight">
+                                <div class="achievement-label">أن تصبح المملكة نموذجاً عالمياً في تيسير التجارة</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">استدامة الاقتصاد</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">كفاءة الكوادر</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- التحول الرقمي والخدمات -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">💻 التحول الرقمي والخدمات</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-label">التحول الرقمي ومنظومة الخدمات الرقمية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">الفوترة الإلكترونية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">المزادات الإلكترونية</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- العمليات الجمركية -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🏭 العمليات الجمركية</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">تنظيم جميع الأنشطة المتعلقة بالعمل الجمركي والمنافذ الجمركية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">التطور والدقة في أنظمة الرقابة في المنافذ</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">التنوع في الخيارات اللوجستية للمستوردين والمصدرين</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">قرار إدخال البضائع مؤقتاً للمملكة العربية السعودية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">مناطق الإيداع</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">أدلة الإرشادات في الاستيراد والتصدير</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الضرائب المتخصصة -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">📊 الضرائب المتخصصة</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">ضريبة الاستقطاع</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">ضريبة التصرفات العقارية</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الشفافية والامتثال -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🔍 الشفافية والامتثال</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">شفافية الإجراءات وتعزيز الامتثال</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">وضوح وبساطة وسهولة الإجراءات</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">منهجية حل وتسوية الخلافات الزكوية والضريبية والجمركية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">التعامل مع الشكاوى</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الشراكات والأمن -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🤝 الشراكات والأمن</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">شراكات الهيئة الفاعلة مع الجهات المختلفة، مثل هيئة الرقابة ومكافحة الفساد</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">إحباط محاولات التهريب</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">رفع الدعاوى على المتضررين</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الخدمات المتخصصة -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🏪 الخدمات المتخصصة</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card">
+                                <div class="achievement-label">خدمات الأسواق الحرة</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-label">الدور التوعوي للهيئة</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dropdown 3: الإنجازات والتطوير مع البيانات الفعلية -->
+                <div class="dropdown-header" onclick="toggleDropdown('achievements-dropdown')">
+                    <h3>⭐ الإنجازات والتطوير</h3>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <div id="achievements-dropdown" class="dropdown-content">
+                    <!-- العمليات الجمركية والضريبية -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🏢 العمليات الجمركية والضريبية</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">2.3M</div>
+                                <div class="achievement-label">حاوية مفسوحة</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">5.9M</div>
+                                <div class="achievement-label">بيان جمركي</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">1.6M</div>
+                                <div class="achievement-label">إقرار زكوي وضريبي</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">1.59M</div>
+                                <div class="achievement-label">مكلف مسجل في الهيئة</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- البنية التحتية والتطوير -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🏗️ البنية التحتية والتطوير</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">8</div>
+                                <div class="achievement-label">متاجر جديدة في مختلف مطارات المملكة</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">12</div>
+                                <div class="achievement-label">منطقة إيداع مرخصة</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">214</div>
+                                <div class="achievement-label">مزاد منفذ</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">400</div>
+                                <div class="achievement-label">مشغل اقتصادي</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الأمن والرقابة -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🛡️ الأمن والرقابة</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">50K</div>
+                                <div class="achievement-label">حالة ضبط أمنية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">430</div>
+                                <div class="achievement-label">فرقة من الوسائل الحية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">190</div>
+                                <div class="achievement-label">حملة تفتيشية</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- التدريب والتطوير البشري -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">👥 التدريب والتطوير البشري</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">8.6K</div>
+                                <div class="achievement-label">موظف مدرب</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">1K+</div>
+                                <div class="achievement-label">متدرب في برامج حديثي التخرج</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- التحول الرقمي والخدمات الإلكترونية -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">💻 التحول الرقمي والخدمات الإلكترونية</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">مليار</div>
+                                <div class="achievement-label">فاتورة تمت مشاركتها مع منصة فاتورة</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">150+</div>
+                                <div class="achievement-label">خدمة إلكترونية</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">1.3M</div>
+                                <div class="achievement-label">مستفيد من تطبيق زاتكا</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">3M</div>
+                                <div class="achievement-label">زيارة لمنصة زكاتي</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">500K+</div>
+                                <div class="achievement-label">عملية دخول لحاسبة الزكاة</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- خدمة العملاء والاتصالات -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">📞 خدمة العملاء والاتصالات</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">1.5M</div>
+                                <div class="achievement-label">مكالمة مستقبلة على الرقم الموحد</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">6 ثواني</div>
+                                <div class="achievement-label">متوسط سرعة الرد</div>
+                            </div>
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">96%</div>
+                                <div class="achievement-label">نسبة رضا العملاء عن مراكز الاتصال</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الشراكات والعلاقات الخارجية -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🤝 الشراكات والعلاقات الخارجية</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">133</div>
+                                <div class="achievement-label">شريك استراتيجي</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">70+</div>
+                                <div class="achievement-label">اتفاقية دولية ومذكرة تفاهم</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">60+</div>
+                                <div class="achievement-label">فعالية ومؤتمر خارجي</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- التواصل والأنشطة المجتمعية -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">📱 التواصل والأنشطة المجتمعية</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">1.8M</div>
+                                <div class="achievement-label">متابع في تطبيقات التواصل الاجتماعي</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">80+</div>
+                                <div class="achievement-label">نشاط اجتماعي</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- الجوائز والتقدير -->
+                    <div class="achievement-section">
+                        <h4 class="achievement-category">🏆 الجوائز والتقدير</h4>
+                        <div class="achievement-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-number">#1</div>
+                                <div class="achievement-label">جائزة المركز الأول في التحول الرقمي للعام 2023</div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-number">30+</div>
+                                <div class="achievement-label">جائزة محلية وعالمية لمختلف قطاعات الهيئة</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ملاحظة -->
+                    <div style="background: linear-gradient(135deg, #e8f5e8, #e1f5fe); padding: 20px; border-radius: 12px; margin-top: 20px; border-right: 4px solid #00b4a6;">
+                        <p style="color: #00695c; font-size: 0.95rem; font-style: italic; text-align: center; margin: 0; line-height: 1.6;">
+                            📝 <strong>ملاحظة:</strong> هذه القائمة تمثل ملخص لفيديو يعرض إنجازات عام 2023.
+                        </p>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم منهجية تحليل المضمون الإعلامي -->
+            <section class="section methodology-section">
+                <h2 class="section-title">منهجية تحليل المضمون الإعلامي</h2>
+                <div class="introduction-content">
+                    <div class="discussion-intro">
+                        <h3 style="color: #00695c; font-size: 1.3rem; font-weight: 600; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            💬 نقاش تفاعلي:
+                        </h3>
+                        <p>
+                            يهدف هذا النقاش إلى عرض منهجية التغطية الإعلامية باستخدام تحليل المضمون الإعلامي. من خلال استعراض العلاقة بين أهمية الرسائل الإعلامية ومدى تكرارها (الزخم الإعلامي)، وماهية الإجراءات الأنسب للوصول إلى مضمون إعلامي متوازن.
+                        </p>
+                    </div>
+
+                    <!-- الرسمة التوضيحية -->
+                    <div class="methodology-diagram">
+                        <div class="diagram-container">
+                            <svg width="100%" height="100%" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+                                <!-- خلفية الرسمة -->
+                                <rect width="600" height="500" fill="#f8f9fa" rx="12"/>
+                                
+                                <!-- المربعات الأربعة -->
+                                <!-- تعزيز (أعلى يسار) -->
+                                <rect x="50" y="50" width="225" height="175" fill="url(#gradientGreen)" stroke="white" stroke-width="2"/>
+                                <text x="162.5" y="137.5" text-anchor="middle" fill="white" font-size="24" font-weight="bold" font-family="Tajawal">تعزيز</text>
+                                
+                                <!-- تركيز (أعلى يمين) -->
+                                <rect x="325" y="50" width="225" height="175" fill="url(#gradientTeal)" stroke="white" stroke-width="2"/>
+                                <text x="437.5" y="137.5" text-anchor="middle" fill="white" font-size="24" font-weight="bold" font-family="Tajawal">تركيز</text>
+                                
+                                <!-- تصحيح (أسفل يسار) -->
+                                <rect x="50" y="275" width="225" height="175" fill="url(#gradientBlue)" stroke="white" stroke-width="2"/>
+                                <text x="162.5" y="362.5" text-anchor="middle" fill="white" font-size="24" font-weight="bold" font-family="Tajawal">تصحيح</text>
+                                
+                                <!-- تحسين (أسفل يمين) -->
+                                <rect x="325" y="275" width="225" height="175" fill="url(#gradientOrange)" stroke="white" stroke-width="2"/>
+                                <text x="437.5" y="362.5" text-anchor="middle" fill="white" font-size="24" font-weight="bold" font-family="Tajawal">تحسين</text>
+                                
+                                <!-- المحور الأفقي -->
+                                <line x1="50" y1="262.5" x2="550" y2="262.5" stroke="#2c5282" stroke-width="3"/>
+                                <!-- سهم المحور الأفقي -->
+                                <polygon points="550,262.5 535,255 535,270" fill="#48bb78"/>
+                                
+                                <!-- المحور العمودي -->
+                                <line x1="300" y1="50" x2="300" y2="450" stroke="#2c5282" stroke-width="3"/>
+                                <!-- سهم المحور العمودي -->
+                                <polygon points="300,50 293,65 307,65" fill="#48bb78"/>
+                                
+                                <!-- تسميات المحاور -->
+                                <!-- أهمية الرسائل -->
+                                <text x="15" y="250" text-anchor="middle" fill="#2c5282" font-size="16" font-weight="bold" font-family="Tajawal" transform="rotate(-90 15 250)">أهمية الرسائل</text>
+                                
+                                <!-- تكرار الرسائل -->
+                                <text x="300" y="495" text-anchor="middle" fill="#2c5282" font-size="16" font-weight="bold" font-family="Tajawal">تكرار الرسائل - (الزخم)</text>
+                                
+                                <!-- مقاييس المحاور -->
+                                <!-- مرتفعة (في منتصف طرف المحور العمودي) -->
+                                <rect x="275" y="25" width="50" height="20" fill="#48bb78" rx="10"/>
+                                <text x="300" y="38" text-anchor="middle" fill="white" font-size="12" font-weight="bold" font-family="Tajawal">مرتفعة</text>
+                                
+                                <!-- منخفضة (في منتصف أسفل المحور العمودي) -->
+                                <rect x="275" y="460" width="60" height="20" fill="#e53e3e" rx="10"/>
+                                <text x="305" y="473" text-anchor="middle" fill="white" font-size="12" font-weight="bold" font-family="Tajawal">منخفضة</text>
+                                
+                                <!-- مرتفعة (في منتصف طرف المحور الأفقي) -->
+                                <rect x="505" y="252" width="50" height="20" fill="#48bb78" rx="10"/>
+                                <text x="530" y="265" text-anchor="middle" fill="white" font-size="12" font-weight="bold" font-family="Tajawal">مرتفعة</text>
+                                
+                                <!-- منخفضة (في منتصف بداية المحور الأفقي) -->
+                                <rect x="20" y="252" width="60" height="20" fill="#e53e3e" rx="10"/>
+                                <text x="50" y="265" text-anchor="middle" fill="white" font-size="12" font-weight="bold" font-family="Tajawal">منخفضة</text>
+                                
+                                <!-- الدائرة المركزية -->
+                                <circle cx="300" cy="262.5" r="70" fill="url(#gradientCenter)" stroke="white" stroke-width="5"/>
+                                <text x="300" y="255" text-anchor="middle" fill="white" font-size="18" font-weight="bold" font-family="Tajawal">المضمون</text>
+                                <text x="300" y="275" text-anchor="middle" fill="white" font-size="16" font-weight="bold" font-family="Tajawal">الإعلامي</text>
+                                
+                                <!-- التدرجات -->
+                                <defs>
+                                    <linearGradient id="gradientTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00b4a6;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#4dd0e1;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="gradientGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#81c784;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#66bb6a;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="gradientOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#ff7043;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#ff5722;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="gradientBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#42a5f5;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#2196f3;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="gradientCenter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4299e1;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#63b3ed;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم تقرير التحليل الإعلامي الاستراتيجي -->
+            <section class="section">
+                <h2 class="section-title">تقرير التحليل الإعلامي الاستراتيجي: تقييم السمعة المؤسسية لهيئة الزكاة والضريبة والجمارك (ZATCA)</h2>
+                <div class="introduction-content">
+                    <div style="background: linear-gradient(135deg, #00b4a6 0%, #4dd0e1 100%); color: white; padding: 25px; border-radius: 15px; margin-bottom: 30px; text-align: center;">
+                        <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 10px;">📊 نطاق التحليل: آخر 12 شهرًا</h3>
+                        <p style="font-size: 1.1rem; opacity: 0.95;">تحليل استراتيجي معمق للحضور الإعلامي والسمعة المؤسسية</p>
+                    </div>
+
+                    <!-- الملخص التنفيذي -->
+                    <div style="margin-bottom: 40px;">
+                        <div style="background: linear-gradient(90deg, #00b4a6, #4dd0e1); height: 4px; border-radius: 2px; margin-bottom: 20px;"></div>
+                        <h3 style="color: #00695c; font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            📋 1. ملخص تنفيذي
+                        </h3>
+                        <p style="margin-bottom: 20px; line-height: 1.8;">
+                            يقدم هذا التقرير تحليلًا استراتيجيًا معمقًا للحضور الإعلامي والسمعة المؤسسية لهيئة الزكاة والضريبة والجمارك (ZATCA) خلال الاثني عشر شهرًا الماضية، ويقيم مدى توافق الصورة الذهنية المنعكسة إعلاميًا مع الإنجازات التشغيلية والرقمية الضخمة التي أعلنت عنها الهيئة.
+                        </p>
+                        
+                        <!-- النتائج الرئيسية -->
+                        <div style="background: #f8f9fa; border-right: 5px solid #00b4a6; padding: 25px; border-radius: 10px; margin: 25px 0;">
+                            <h4 style="color: #00695c; font-weight: 600; margin-bottom: 15px; font-size: 1.2rem;">🎯 النتائج الرئيسية:</h4>
+                            <p style="line-height: 1.8;">
+                                يكشف التحليل عن وجود حضور إعلامي محلي <strong style="color: #00b4a6;">"مُدار" (Managed)</strong> وناجح للغاية في بث الرسائل التشغيلية والإجرائية، مدفوعًا بشكل أساسي بالبيانات الصحفية الرسمية. في المقابل، تعاني الهيئة من <strong style="color: #e53e3e;">"فجوة سمعة" (Reputation Gap)</strong> هائلة على المستويين الإقليمي والدولي، حيث يكاد يكون حضورها معدومًا. وعندما تُذكر الهيئة دوليًا، فإن ذلك يتم في سياق <strong style="color: #ff7043;">"الامتثال السلبي" (Passive Compliance)</strong> كجهة تنظيمية تُدفع لها الرسوم، وليس كـ <strong style="color: #81c784;">"مُمكّن استراتيجي" (Strategic Enabler)</strong> لبيئة الاستثمار.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- الفجوة الأساسية -->
+                    <div style="margin-bottom: 40px;">
+                        <div style="background: linear-gradient(90deg, #ff7043, #ff5722); height: 4px; border-radius: 2px; margin-bottom: 20px;"></div>
+                        <h3 style="color: #bf360c; font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            ⚠️ الفجوة الأساسية (الإنجاز مقابل السمعة)
+                        </h3>
+                        <div style="background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%); padding: 25px; border-radius: 15px; border: 2px solid #ff7043;">
+                            <p style="line-height: 1.8; margin-bottom: 15px;">
+                                هناك تناقض صارخ بين الإنجازات الرقمية واللوجستية المُثبتة مثل:
+                            </p>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
+                                <div style="background: white; padding: 15px; border-radius: 10px; border-right: 4px solid #00b4a6;">
+                                    <strong style="color: #00b4a6;">⏰ خفض زمن الفسح الجمركي</strong><br>
+                                    من 24 إلى 5 ساعات
+                                </div>
+                                <div style="background: white; padding: 15px; border-radius: 10px; border-right: 4px solid #4dd0e1;">
+                                    <strong style="color: #4dd0e1;">📦 فسح الحاويات</strong><br>
+                                    2.3 مليون حاوية
+                                </div>
+                            </div>
+                            <p style="line-height: 1.8;">
+                                وبين الغياب التام لهذه القصص عن السرد الاقتصادي الإقليمي والدولي. السرد الإعلامي الحالي لا يعكس مكانة الهيئة الحقيقية كـ <strong style="color: #00b4a6;">"مُمكّن" (Enabler)</strong> محوري لرؤية 2030 وهدف المملكة كمركز لوجستي عالمي.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- الموضوعات ذات الزخم الأعلى -->
+                    <div style="margin-bottom: 40px;">
+                        <div style="background: linear-gradient(90deg, #81c784, #66bb6a); height: 4px; border-radius: 2px; margin-bottom: 20px;"></div>
+                        <h3 style="color: #2e7d32; font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            📈 الموضوعات ذات الزخم الأعلى (محليًا)
+                        </h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                            <div style="background: linear-gradient(135deg, #e8f5e8 0%, #f1f8e9 100%); padding: 20px; border-radius: 15px; border-top: 5px solid #81c784;">
+                                <h4 style="color: #2e7d32; font-weight: 600; margin-bottom: 10px;">🧾 الفوترة الإلكترونية (فاتورة)</h4>
+                                <p style="font-size: 0.95rem; line-height: 1.6;">إعلان موجاتها المتتالية وتطبيقها التدريجي</p>
+                            </div>
+                            <div style="background: linear-gradient(135deg, #e0f2f1 0%, #e8f5e8 100%); padding: 20px; border-radius: 15px; border-top: 5px solid #00b4a6;">
+                                <h4 style="color: #00695c; font-weight: 600; margin-bottom: 10px;">💰 مبادرات إلغاء الغرامات</h4>
+                                <p style="font-size: 0.95rem; line-height: 1.6;">برامج التسامح والعفو الضريبي</p>
+                            </div>
+                            <div style="background: linear-gradient(135deg, #e1f5fe 0%, #e0f2f1 100%); padding: 20px; border-radius: 15px; border-top: 5px solid #4dd0e1;">
+                                <h4 style="color: #0277bd; font-weight: 600; margin-bottom: 10px;">🚫 إحباط محاولات التهريب</h4>
+                                <p style="font-size: 0.95rem; line-height: 1.6;">العمليات الأمنية ومكافحة التهريب</p>
+                            </div>
+                        </div>
+                        <div style="background: #f8f9fa; border-right: 5px solid #81c784; padding: 20px; border-radius: 10px; margin-top: 20px;">
+                            <p style="line-height: 1.7;">
+                                يعكس هذا نجاحًا واضحًا في <strong style="color: #2e7d32;">"الاتصال التشغيلي" (Operational Communication)</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- الموضوعات ذات الزخم الأقل -->
+                    <div style="margin-bottom: 40px;">
+                        <div style="background: linear-gradient(90deg, #ff7043, #ff5722); height: 4px; border-radius: 2px; margin-bottom: 20px;"></div>
+                        <h3 style="color: #bf360c; font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            📉 الموضوعات ذات الزخم الأقل (المنسية)
+                        </h3>
+                        <div style="background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%); padding: 25px; border-radius: 15px; border: 2px solid #ff7043;">
+                            <p style="line-height: 1.8; margin-bottom: 20px;">
+                                الموضوعات الاستراتيجية التي تبني السمعة الدولية غائبة تمامًا:
+                            </p>
+                            <div style="display: grid; gap: 15px;">
+                                <div style="background: white; padding: 15px; border-radius: 10px; border-right: 4px solid #ff7043;">
+                                    <strong style="color: #bf360c;">🌍 المملكة كمركز لوجستي عالمي:</strong> يُذكر كهدف وطني، لكن دور ZATCA الحاسم فيه غائب إعلاميًا
+                                </div>
+                                <div style="background: white; padding: 15px; border-radius: 10px; border-right: 4px solid #ff7043;">
+                                    <strong style="color: #bf360c;">👥 كفاءة الكوادر البشرية:</strong> تدريب 8,600 موظف لا يحظى بأي زخم يُذكر
+                                </div>
+                                <div style="background: white; padding: 15px; border-radius: 10px; border-right: 4px solid #ff7043;">
+                                    <strong style="color: #bf360c;">⚖️ منهجية حل الخلافات:</strong> الإنجازات في هذا المجال غائبة إعلاميًا
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- خاتمة التقرير -->
+                    <div style="background: linear-gradient(135deg, #00b4a6 0%, #4dd0e1 100%); color: white; padding: 25px; border-radius: 15px; text-align: center;">
+                        <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 15px;">📊 خلاصة التحليل</h4>
+                        <p style="font-size: 1.1rem; line-height: 1.7; opacity: 0.95;">
+                            الحاجة ملحة لتحول استراتيجي في الخطة الإعلامية للهيئة، من التركيز على "ما تفعله" إلى إبراز "الأثر الذي تحققه" على المستوى الوطني والدولي
+                        </p>
+                    </div>
+
+                    <!-- قسم مؤشر الحضور الإعلامي -->
+                    <div style="margin-top: 50px;">
+                        <div style="background: linear-gradient(90deg, #00b4a6, #4dd0e1); height: 4px; border-radius: 2px; margin-bottom: 20px;"></div>
+                        <h3 style="color: #00695c; font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            📊 2. مؤشر الحضور الإعلامي (تحليل كمي)
+                        </h3>
+                        
+                        <div style="background: linear-gradient(135deg, #f0fdfa 0%, #e6fffa 100%); padding: 30px; border-radius: 15px; border: 2px solid #00b4a6;">
+                            <!-- المقدمة التعريفية -->
+                            <div style="background: white; padding: 25px; border-radius: 15px; margin-bottom: 30px; border-right: 5px solid #00b4a6;">
+                                <p style="line-height: 1.8; font-size: 1.1rem; color: #555;">
+                                    يقيس هذا القسم حجم التغطية الإعلامية (الزخم) محليًا ودوليًا، ويحدد الموضوعات التي نجحت الهيئة في إيصالها وتلك التي بقيت خارج نطاق الرؤية الإعلامية.
+                                </p>
+                            </div>
+
+                            <!-- التغطية الإعلامية المحلية -->
+                            <div style="margin-bottom: 40px;">
+                                <div style="background: linear-gradient(90deg, #81c784, #66bb6a); height: 3px; border-radius: 2px; margin-bottom: 15px;"></div>
+                                <h4 style="color: #2e7d32; font-size: 1.4rem; font-weight: 700; margin-bottom: 20px;">
+                                    🇸🇦 التغطية الإعلامية المحلية (المملكة العربية السعودية)
+                                </h4>
+                                
+                                <div style="background: white; padding: 25px; border-radius: 15px; border: 2px solid #81c784; margin-bottom: 25px;">
+                                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: center; margin-bottom: 20px;">
+                                        <div>
+                                            <h5 style="color: #2e7d32; font-weight: 600; margin-bottom: 15px; font-size: 1.2rem;">📈 النتيجة الرئيسية:</h5>
+                                            <p style="line-height: 1.8; color: #555;">
+                                                يُظهر الرصد حجمًا كبيرًا من الحضور الإعلامي المحلي للهيئة. لكن التحليل العميق يكشف أن هذا الحضور هو <strong style="color: #00b4a6;">"حضور مُدار" (Managed Presence)</strong> وليس <strong style="color: #81c784;">"حضور مكتسب" (Earned Media)</strong> بالدرجة الأولى.
+                                            </p>
+                                        </div>
+                                        <div style="text-align: center;">
+                                            <div style="background: linear-gradient(135deg, #00b4a6 0%, #4dd0e1 100%); color: white; padding: 20px; border-radius: 15px;">
+                                                <div style="font-size: 2.5rem; margin-bottom: 10px;">📡</div>
+                                                <strong>حضور مُدار</strong><br>
+                                                <small>vs حضور مكتسب</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; border-right: 4px solid #81c784;">
+                                        <p style="line-height: 1.8; color: #555;">
+                                            الغالبية العظمى من المواد المرصودة هي بيانات صحفية رسمية صادرة عن الهيئة نفسها ومنشورة عبر وكالة الأنباء السعودية (SPA) أو عبر الموقع الرسمي للهيئة، بالإضافة إلى تقارير الأداء الحكومية. هذا يعني أن ZATCA تنجح في <strong style="color: #00b4a6;">"بث" (Broadcasting)</strong> رسائلها، لكنها لا تزال تفتقر إلى التغطية التحليلية العضوية (Organic) من قبل وسائل الإعلام الاقتصادية المحلية.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- جدول توزيع الزخم الإعلامي -->
+                                <div style="background: white; padding: 25px; border-radius: 15px; border: 2px solid #4dd0e1;">
+                                    <h5 style="color: #0277bd; font-weight: 600; margin-bottom: 20px; text-align: center;">
+                                        📊 جدول 1: مؤشر الحضور الإعلامي المحلي (توزيع الزخم)
+                                    </h5>
+                                    
+                                    <!-- زخم مرتفع -->
+                                    <div style="margin-bottom: 25px;">
+                                        <div style="background: linear-gradient(135deg, #e8f5e8 0%, #f1f8e9 100%); padding: 20px; border-radius: 12px; border-right: 5px solid #81c784;">
+                                            <h6 style="color: #2e7d32; font-weight: 700; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                                                📈 زخم مرتفع
+                                            </h6>
+                                            <div style="display: grid; gap: 15px;">
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #2e7d32;">🧾 الفوترة الإلكترونية (فاتورة):</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">تغطية إجرائية مكثفة حول إطلاق الموجات الجديدة والمعايير</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #2e7d32;">💰 التعامل مع الشكاوى (مبادرات الإعفاء):</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">حضور قوي جداً لـ "مبادرة إلغاء الغرامات" وتمديدها</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #2e7d32;">🚫 إحباط محاولات التهريب:</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">قصص متكررة وناجحة تظهر دور الهيئة الأمني</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #2e7d32;">📋 تقديم الإقرارات الضريبية:</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">إعلانات ودعوات دورية لتقديم الإقرارات في مواعيدها</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- زخم متوسط -->
+                                    <div style="margin-bottom: 25px;">
+                                        <div style="background: linear-gradient(135deg, #e0f2f1 0%, #e8f5e8 100%); padding: 20px; border-radius: 12px; border-right: 5px solid #00b4a6;">
+                                            <h6 style="color: #00695c; font-weight: 700; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                                                📊 زخم متوسط
+                                            </h6>
+                                            <div style="display: grid; gap: 15px;">
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #00695c;">� جباية الزكاة والضرائب (كسياق):</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">تُذكر الهيئة بشكل روتيني في التقارير السنوية للشركات المدرجة</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #00695c;">🔍 الشفافية وتعزيز الامتثال:</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">تُذكر ضمنياً من خلال مبادرات الإعفاء وتقارير فض المنازعات</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #00695c;">💻 التحول الرقمي (بشكل عام):</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">يُذكر كجزء من إطلاق الخدمات أو الفوترة، أو في تقارير حكومية</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- زخم منخفض / منعدم -->
+                                    <div style="margin-bottom: 25px;">
+                                        <div style="background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%); padding: 20px; border-radius: 12px; border-right: 5px solid #ff7043;">
+                                            <h6 style="color: #bf360c; font-weight: 700; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                                                📉 زخم منخفض / منعدم
+                                            </h6>
+                                            <div style="display: grid; gap: 15px;">
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #bf360c;">� المملكة كمركز لوجستي عالمي:</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">يُذكر كهدف وطني، لكن دور ZATCA كمُمكّن له غائب إعلامياً</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #bf360c;">👥 كفاءة الكوادر البشرية:</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">إنجاز تدريب 8,600 موظف و 1,000 متدرب غائب تماماً عن الإعلام</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #bf360c;">⚖️ منهجية حل وتسوية الخلافات:</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">الحضور الوحيد هو تقرير إجرائي من لجان المنازعات</p>
+                                                </div>
+                                                <div style="background: white; padding: 15px; border-radius: 8px;">
+                                                    <strong style="color: #bf360c;">🏪 خدمات الأسواق الحرة:</strong>
+                                                    <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">إنجاز افتتاح 8 متاجر جديدة غائب تماماً</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- التغطية الإعلامية الإقليمية والدولية -->
+                            <div style="margin-bottom: 40px;">
+                                <div style="background: linear-gradient(90deg, #ff7043, #ff5722); height: 3px; border-radius: 2px; margin-bottom: 15px;"></div>
+                                <h4 style="color: #bf360c; font-size: 1.4rem; font-weight: 700; margin-bottom: 20px;">
+                                    🌍 التغطية الإعلامية الإقليمية والدولية
+                                </h4>
+                                
+                                <div style="background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%); padding: 25px; border-radius: 15px; border: 2px solid #ff7043; margin-bottom: 25px;">
+                                    <div style="text-align: center; margin-bottom: 25px;">
+                                        <div style="background: linear-gradient(135deg, #ff7043 0%, #ff5722 100%); color: white; padding: 20px; border-radius: 15px; display: inline-block;">
+                                            <div style="font-size: 2.5rem; margin-bottom: 10px;">⚠️</div>
+                                            <strong style="font-size: 1.2rem;">النتيجة الصادمة</strong><br>
+                                            <span style="opacity: 0.9;">حضور ضئيل إلى حد الانعدام</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <p style="line-height: 1.8; font-size: 1.1rem; color: #555; text-align: center; margin-bottom: 20px;">
+                                        يُظهر التحليل أن إجمالي الحضور الإعلامي للهيئة في النطاقين الإقليمي والدولي <strong style="color: #bf360c;">ضئيل جداً إلى حد الانعدام</strong>.
+                                    </p>
+                                </div>
+
+                                <!-- التحليل الإقليمي -->
+                                <div style="background: white; padding: 25px; border-radius: 15px; border: 2px solid #ff7043; margin-bottom: 25px;">
+                                    <h5 style="color: #bf360c; font-weight: 600; margin-bottom: 15px;">🏛️ التحليل الإقليمي (مصر، الإمارات، تركيا):</h5>
+                                    <div style="background: #fef7ff; padding: 20px; border-radius: 10px; border-right: 4px solid #ff7043;">
+                                        <p style="line-height: 1.8; color: #555;">
+                                            على الرغم من كون هذه الدول <strong style="color: #bf360c;">شركاء تجاريين رئيسيين للمملكة</strong>، إلا أن البحث لم يسفر عن أي تغطية إقليمية جوهرية لـ ZATCA. يتم ذكر المملكة كسوق مستهدف أو كمركز لوجستي ناشئ، لكن لا يتم ذكر ZATCA كـ <strong style="color: #ff7043;">"المُسهّل" (Facilitator)</strong> للوصول إلى هذا السوق. هذه <strong style="color: #bf360c;">فجوة خطيرة في التواصل مع الشركاء التجاريين المباشرين</strong>.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- التحليل الدولي -->
+                                <div style="background: white; padding: 25px; border-radius: 15px; border: 2px solid #e53e3e;">
+                                    <h5 style="color: #c62828; font-weight: 600; margin-bottom: 15px;">🌐 التحليل الدولي (أمريكا، أوروبا، الصين):</h5>
+                                    <div style="background: #ffebee; padding: 20px; border-radius: 10px; border-right: 4px solid #e53e3e; margin-bottom: 20px;">
+                                        <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+                                            هنا تكمن <strong style="color: #c62828;">الفجوة الأكبر</strong>. عمليات البحث الممنهجة في المنافذ الإخبارية الاقتصادية العالمية الكبرى (Reuters, Bloomberg, FT, WSJ) عن سياسات الجمارك والضرائب السعودية لم تسفر عن أي نتائج جوهرية ذات صلة خلال الـ 12 شهراً الماضية.
+                                        </p>
+                                        <div style="background: #c62828; color: white; padding: 15px; border-radius: 8px; text-align: center;">
+                                            <strong>"الصمت الإعلامي الدولي" (International Media Silence)</strong>
+                                        </div>
+                                    </div>
+                                    
+                                    <h6 style="color: #c62828; font-weight: 600; margin-bottom: 15px;">الإشارات القليلة (ثلاث فئات سلبية):</h6>
+                                    <div style="display: grid; gap: 15px;">
+                                        <div style="background: #ffcdd2; padding: 15px; border-radius: 8px; border-right: 4px solid #f44336;">
+                                            <strong style="color: #c62828;">1. سياق العقوبات (Punitive):</strong>
+                                            <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">تُذكر الهيئة بشكل عابر كجهة تم الحصول منها على "إعفاء من الغرامات"</p>
+                                        </div>
+                                        <div style="background: #ffcdd2; padding: 15px; border-radius: 8px; border-right: 4px solid #ff5722;">
+                                            <strong style="color: #c62828;">2. سياق الامتثال (Compliance):</strong>
+                                            <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">تُذكر كجهة استلام مدفوعات أو كمصدر "خلافات" أو "عدم يقين" - ترسم ZATCA كـ "تكلفة" وليس "شريك"</p>
+                                        </div>
+                                        <div style="background: #ffcdd2; padding: 15px; border-radius: 8px; border-right: 4px solid #ff7043;">
+                                            <strong style="color: #c62828;">3. سياق هامشي (Marginal):</strong>
+                                            <p style="margin: 5px 0; color: #555; font-size: 0.95rem;">يُذكر نظام "فاتورة" السعودي كواحد من عدة أنظمة عالمية، دون إشارة إلى حجم الإنجاز الفعلي</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- الاستنتاج الكمي -->
+                            <div style="background: linear-gradient(135deg, #00b4a6 0%, #4dd0e1 100%); color: white; padding: 30px; border-radius: 15px; text-align: center;">
+                                <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 20px;">📊 الاستنتاج الكمي</h4>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center;">
+                                    <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 12px;">
+                                        <h5 style="margin-bottom: 10px;">� محلياً</h5>
+                                        <p style="opacity: 0.95; line-height: 1.6;">موجودة بقوة كـ <strong>"جهة مُعلنة"</strong><br>(Announcer)</p>
+                                    </div>
+                                    <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 12px;">
+                                        <h5 style="margin-bottom: 10px;">🌍 دولياً</h5>
+                                        <p style="opacity: 0.95; line-height: 1.6;">غائبة تماماً كـ <strong>"فاعل اقتصادي"</strong><br>(Economic Player)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قسم تحليل أداء المحاور الرئيسية -->
+                <div style="margin-top: 50px;">
+                    <div style="background: linear-gradient(90deg, #4dd0e1, #81c784); height: 4px; border-radius: 2px; margin-bottom: 20px;"></div>
+                    <h3 style="color: #00695c; font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                        🎭 3. تحليل أداء المحاور الرئيسية (النغمة والصورة الذهنية)
+                    </h3>
+                    
+                    <div style="background: linear-gradient(135deg, #e0f7fa 0%, #e8f5e8 100%); padding: 30px; border-radius: 15px; border: 2px solid #4dd0e1;">
+                        <!-- المقدمة التعريفية -->
+                        <div style="background: white; padding: 25px; border-radius: 15px; margin-bottom: 30px; border-right: 5px solid #4dd0e1;">
+                            <div style="text-align: center; margin-bottom: 20px;">
+                                <div style="background: linear-gradient(135deg, #4dd0e1 0%, #81c784 100%); color: white; padding: 20px; border-radius: 12px; display: inline-block;">
+                                    <h4 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 10px;">🔍 التحليل النوعي</h4>
+                                    <p style="font-size: 1rem; opacity: 0.95;">من الكم إلى الكيف</p>
+                                </div>
+                            </div>
+                            <p style="line-height: 1.8; font-size: 1.1rem; color: #555; text-align: center;">
+                                يتجاوز هذا القسم <strong style="color: #00b4a6;">"الكم"</strong> ليركز على <strong style="color: #81c784;">"الكيف"</strong>، محللاً الصورة الذهنية والنغمة الإعلامية للمحاور الثلاثة الرئيسية لعمل الهيئة.
+                            </p>
+                        </div>
+
+                        <!-- المحور الأول: الزكاة والالتزام -->
+                        <div style="margin-bottom: 40px;">
+                            <div style="background: linear-gradient(90deg, #81c784, #66bb6a); height: 3px; border-radius: 2px; margin-bottom: 15px;"></div>
+                            <h4 style="color: #2e7d32; font-size: 1.4rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                                🕌 المحور الأول: الزكاة والالتزام (الضريبي والديني)
+                            </h4>
+                            
+                            <!-- الصورة الذهنية محلياً -->
+                            <div style="background: white; padding: 25px; border-radius: 15px; border: 2px solid #81c784; margin-bottom: 20px;">
+                                <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 25px; align-items: center;">
+                                    <div style="text-align: center;">
+                                        <div style="background: linear-gradient(135deg, #81c784 0%, #66bb6a 100%); color: white; padding: 20px; border-radius: 15px;">
+                                            <div style="font-size: 2.5rem; margin-bottom: 10px;">😊</div>
+                                            <strong style="font-size: 1.1rem;">الصورة الذهنية محلياً</strong><br>
+                                            <span style="opacity: 0.9; font-size: 0.95rem;">إيجابية إلى محايدة</span>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h5 style="color: #2e7d32; font-weight: 600; margin-bottom: 15px;">✅ المؤشرات الإيجابية:</h5>
+                                        <ul style="list-style: none; padding: 0; color: #555;">
+                                            <li style="margin: 10px 0; padding-right: 25px; position: relative; line-height: 1.6;">
+                                                <span style="position: absolute; right: 0; color: #81c784; font-weight: bold; font-size: 1.2rem;">•</span>
+                                                تظهر ZATCA كجهة <strong style="color: #2e7d32;">مُنظِّمة لإجراءات الزكاة</strong>
+                                            </li>
+                                            <li style="margin: 10px 0; padding-right: 25px; position: relative; line-height: 1.6;">
+                                                <span style="position: absolute; right: 0; color: #81c784; font-weight: bold; font-size: 1.2rem;">•</span>
+                                                تتمتع بـ <strong style="color: #2e7d32;">المرونة</strong> (مبادرات الإعفاء من الغرامات)
+                                            </li>
+                                            <li style="margin: 10px 0; padding-right: 25px; position: relative; line-height: 1.6;">
+                                                <span style="position: absolute; right: 0; color: #81c784; font-weight: bold; font-size: 1.2rem;">•</span>
+                                                تمتلك <strong style="color: #2e7d32;">دورًا توعويًا نشطًا</strong>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- في تقارير الشركات -->
+                            <div style="background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%); padding: 25px; border-radius: 15px; border: 2px solid #ff7043;">
+                                <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 25px; align-items: center;">
+                                    <div style="text-align: center;">
+                                        <div style="background: linear-gradient(135deg, #ff7043 0%, #ff5722 100%); color: white; padding: 20px; border-radius: 15px;">
+                                            <div style="font-size: 2.5rem; margin-bottom: 10px;">⚠️</div>
+                                            <strong style="font-size: 1.1rem;">في تقارير الشركات</strong><br>
+                                            <span style="opacity: 0.9; font-size: 0.95rem;">محايدة تميل للسلبية</span>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h5 style="color: #bf360c; font-weight: 600; margin-bottom: 15px;">❌ التناقض المهم:</h5>
+                                        <div style="background: white; padding: 20px; border-radius: 10px; border-right: 4px solid #ff7043;">
+                                            <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+                                                في تقارير الأعمال والتقارير السنوية للشركات، تُذكر ZATCA في سياق:
+                                            </p>
+                                            <div style="display: grid; gap: 10px;">
+                                                <div style="background: #ffcdd2; padding: 10px; border-radius: 8px;">
+                                                    <strong style="color: #c62828;">"الالتزامات" (Obligations)</strong>
+                                                </div>
+                                                <div style="background: #ffcdd2; padding: 10px; border-radius: 8px;">
+                                                    <strong style="color: #c62828;">"المخصصات" (Provisions)</strong>
+                                                </div>
+                                                <div style="background: #ffcdd2; padding: 10px; border-radius: 8px;">
+                                                    <strong style="color: #c62828;">"الخلافات" (Disputes)</strong>
+                                                </div>
+                                            </div>
+                                            <div style="background: #d32f2f; color: white; padding: 15px; border-radius: 8px; text-align: center; margin-top: 15px;">
+                                                صورة <strong>"الخصم"</strong> التنظيمي بدلاً من <strong>"الشريك"</strong> المُيسّر
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المحور الثاني: الضريبة -->
+                        <div style="margin-bottom: 40px;">
+                            <div style="background: linear-gradient(90deg, #4dd0e1, #00b4a6); height: 3px; border-radius: 2px; margin-bottom: 15px;"></div>
+                            <h4 style="color: #00695c; font-size: 1.4rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                                🧾 المحور الثاني: الضريبة (الفوترة الإلكترونية والامتثال)
+                            </h4>
+                            
+                            <!-- الصورة الذهنية محلياً -->
+                            <div style="background: white; padding: 25px; border-radius: 15px; border: 2px solid #4dd0e1; margin-bottom: 20px;">
+                                <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 25px; align-items: center;">
+                                    <div style="text-align: center;">
+                                        <div style="background: linear-gradient(135deg, #4dd0e1 0%, #00b4a6 100%); color: white; padding: 20px; border-radius: 15px;">
+                                            <div style="font-size: 2.5rem; margin-bottom: 10px;">😊</div>
+                                            <strong style="font-size: 1.1rem;">محلياً</strong><br>
+                                            <span style="opacity: 0.9; font-size: 0.95rem;">إيجابية في الغالب</span>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h5 style="color: #00695c; font-weight: 600; margin-bottom: 15px;">✅ النقاط الإيجابية:</h5>
+                                        <div style="background: #e0f7fa; padding: 20px; border-radius: 10px; border-right: 4px solid #4dd0e1;">
+                                            <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+                                                ترتبط <strong style="color: #00695c;">"الفوترة الإلكترونية" (فاتورة)</strong> بالتحول الرقمي والشفافية. التغطية إجرائية بحتة (المواعيد، المعايير، الموجات الجديدة).
+                                            </p>
+                                            <div style="background: #ff7043; color: white; padding: 15px; border-radius: 8px; text-align: center;">
+                                                <strong>⚠️ النقص الحرج:</strong> تفتقر لسرد "الأثر" الاقتصادي
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- الصورة الذهنية دولياً -->
+                            <div style="background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%); padding: 25px; border-radius: 15px; border: 2px solid #e53e3e;">
+                                <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 25px; align-items: center;">
+                                    <div style="text-align: center;">
+                                        <div style="background: linear-gradient(135deg, #e53e3e 0%, #c62828 100%); color: white; padding: 20px; border-radius: 15px;">
+                                            <div style="font-size: 2.5rem; margin-bottom: 10px;">💔</div>
+                                            <strong style="font-size: 1.1rem;">دولياً</strong><br>
+                                            <span style="opacity: 0.9; font-size: 0.95rem;">شبه منعدمة</span>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div style="background: white; padding: 20px; border-radius: 10px; border-right: 4px solid #e53e3e;">
+                                            <h5 style="color: #c62828; font-weight: 600; margin-bottom: 15px;">🚨 الفشل الاستراتيجي:</h5>
+                                            <p style="line-height: 1.8; color: #555; margin-bottom: 15px;">
+                                                الإشارة الوحيدة تضع "فاتورة" كواحد من عدة أنظمة، دون أي تقدير لحجم الإنجاز الحقيقي (مليار فاتورة).
+                                            </p>
+                                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px;">
+                                                <div style="background: #c8e6c9; padding: 15px; border-radius: 8px; text-align: center;">
+                                                    <strong style="color: #2e7d32;">✅ نجحت محلياً</strong><br>
+                                                    <small style="color: #555;">إيصال "كيفية" التطبيق</small>
+                                                </div>
+                                                <div style="background: #ffcdd2; padding: 15px; border-radius: 8px; text-align: center;">
+                                                    <strong style="color: #c62828;">❌ فشلت دولياً</strong><br>
+                                                    <small style="color: #555;">إيصال "لماذا" إنجاز عالمي</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المحور الثالث: الجمارك -->
+                        <div style="margin-bottom: 40px;">
+                            <div style="background: linear-gradient(90deg, #00b4a6, #81c784); height: 3px; border-radius: 2px; margin-bottom: 15px;"></div>
+                            <h4 style="color: #00695c; font-size: 1.4rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                                🚛 المحور الثالث: الجمارك (التيسير اللوجستي والأمن)
+                            </h4>
+                            
+                            <!-- الصورة الذهنية محلياً -->
+                            <div style="background: white; padding: 25px; border-radius: 15px; border: 2px solid #00b4a6; margin-bottom: 20px;">
+                                <h5 style="color: #00695c; font-weight: 600; margin-bottom: 20px; text-align: center;">
+                                    🇸🇦 الصورة الذهنية محلياً: مزدوجة وإيجابية للغاية
+                                </h5>
+                                
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px;">
+                                    <!-- جانب الأمن -->
+                                    <div style="background: linear-gradient(135deg, #c8e6c9 0%, #e8f5e8 100%); padding: 20px; border-radius: 15px; border-top: 5px solid #81c784;">
+                                        <div style="text-align: center; margin-bottom: 15px;">
+                                            <div style="background: #81c784; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto 10px;">🛡️</div>
+                                            <h6 style="color: #2e7d32; font-weight: 700;">1. جانب الأمن</h6>
+                                            <span style="background: #2e7d32; color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.85rem;">قوي جداً</span>
+                                        </div>
+                                        <p style="line-height: 1.6; color: #555; text-align: center; font-size: 0.95rem;">
+                                            "إحباط محاولات التهريب" يولد تغطية إعلامية إيجابية ومستمرة تظهر ZATCA كـ <strong style="color: #2e7d32;">"حامي"</strong> للوطن
+                                        </p>
+                                    </div>
+                                    
+                                    <!-- جانب التيسير -->
+                                    <div style="background: linear-gradient(135deg, #ffcdd2 0%, #ffebee 100%); padding: 20px; border-radius: 15px; border-top: 5px solid #ff7043;">
+                                        <div style="text-align: center; margin-bottom: 15px;">
+                                            <div style="background: #ff7043; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto 10px;">📦</div>
+                                            <h6 style="color: #bf360c; font-weight: 700;">2. جانب التيسير</h6>
+                                            <span style="background: #bf360c; color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.85rem;">ضعيف إعلامياً</span>
+                                        </div>
+                                        <p style="line-height: 1.6; color: #555; text-align: center; font-size: 0.95rem;">
+                                            إنجاز مذهل: <strong style="color: #bf360c;">"من 24 ساعة إلى 5 ساعات"</strong> للتخليص الجمركي، لكنه غير موجود في التغطية اليومية
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- الصورة الذهنية دولياً -->
+                            <div style="background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%); padding: 25px; border-radius: 15px; border: 2px solid #e53e3e; margin-bottom: 25px;">
+                                <div style="text-align: center; margin-bottom: 20px;">
+                                    <div style="background: linear-gradient(135deg, #e53e3e 0%, #c62828 100%); color: white; padding: 20px; border-radius: 15px; display: inline-block;">
+                                        <div style="font-size: 2.5rem; margin-bottom: 10px;">🌍</div>
+                                        <strong style="font-size: 1.2rem;">الصورة الذهنية دولياً</strong><br>
+                                        <span style="opacity: 0.9; font-size: 1rem;">منعدمة</span>
+                                    </div>
+                                </div>
+                                <div style="background: white; padding: 20px; border-radius: 10px; border-right: 4px solid #e53e3e;">
+                                    <p style="line-height: 1.8; color: #555; text-align: center;">
+                                        بينما يُذكر هدف <strong style="color: #c62828;">"المملكة كمركز لوجستي"</strong> في الإعلام الاقتصادي، لا يوجد أي ربط إعلامي بين هذا الهدف الوطني وبين ZATCA كـ <strong style="color: #c62828;">"المُمكّن"</strong> الرئيسي له.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- التناقض الاستراتيجي -->
+                            <div style="background: linear-gradient(135deg, #00b4a6 0%, #4dd0e1 100%); color: white; padding: 30px; border-radius: 15px;">
+                                <h5 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; text-align: center;">⚡ التناقض الاستراتيجي</h5>
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px;">
+                                    <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 12px; text-align: center;">
+                                        <div style="font-size: 2rem; margin-bottom: 10px;">📈</div>
+                                        <h6 style="margin-bottom: 10px;">أكبر قصة نجاح</h6>
+                                        <p style="opacity: 0.95; line-height: 1.6; font-size: 0.95rem;">
+                                            <strong>تسهيل الجمارك</strong><br>
+                                            (5 ساعات بدلاً من 24)
+                                        </p>
+                                        <div style="background: rgba(255,82,82,0.8); padding: 8px; border-radius: 8px; margin-top: 10px;">
+                                            <strong>أقل قصة تُروى إعلامياً</strong>
+                                        </div>
+                                    </div>
+                                    
+                                    <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 12px; text-align: center;">
+                                        <div style="font-size: 2rem; margin-bottom: 10px;">🛡️</div>
+                                        <h6 style="margin-bottom: 10px;">القصة الأكثر حضوراً</h6>
+                                        <p style="opacity: 0.95; line-height: 1.6; font-size: 0.95rem;">
+                                            <strong>الأمن والحماية</strong><br>
+                                            (إحباط التهريب)
+                                        </p>
+                                        <div style="background: rgba(255,112,67,0.8); padding: 8px; border-radius: 8px; margin-top: 10px;">
+                                            <strong>قد تخلق انطباع "التشدد"</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 12px; margin-top: 20px; text-align: center;">
+                                    <p style="line-height: 1.7; font-size: 1.1rem;">
+                                        <strong>النتيجة:</strong> انطباع "الصرامة والتشدد" بدلاً من "السرعة والكفاءة" المنشود للمستثمر الأجنبي
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script>
+        // Dropdown functionality
+        function toggleDropdown(id) {
+            const content = document.getElementById(id);
+            const arrow = content.previousElementSibling.querySelector('.dropdown-arrow');
+            
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+                arrow.style.transform = 'rotate(0deg)';
+            } else {
+                // إغلاق جميع القوائم المنسدلة الأخرى
+                document.querySelectorAll('.dropdown-content').forEach(item => {
+                    item.classList.remove('active');
+                });
+                document.querySelectorAll('.dropdown-arrow').forEach(item => {
+                    item.style.transform = 'rotate(0deg)';
+                });
+                
+                // فتح القائمة المحددة
+                content.classList.add('active');
+                arrow.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Apply animation to sections
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.section, .achievement-section').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+
+            // Add smooth scrolling effect for dropdown headers
+            document.querySelectorAll('.dropdown-header').forEach(header => {
+                header.addEventListener('click', function() {
+                    setTimeout(() => {
+                        this.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 100);
+                });
+            });
+
+            // Add hover effects to achievement cards
+            document.querySelectorAll('.achievement-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
